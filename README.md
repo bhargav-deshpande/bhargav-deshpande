@@ -26,9 +26,6 @@ MySQL | MongoDB
 - **Loan Approval Prediction**
   Machine Learning project for predicting loan approval.
 
-- **Samsung Hackathon**
-  Hackathon project involving practical software development.
-
 ---
 
 ## 📚 Currently Learning
